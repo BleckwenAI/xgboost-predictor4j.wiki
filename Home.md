@@ -1,6 +1,4 @@
-Welcome to the xgboost-predictor4j wiki!
-
-**Why another implementation of Xgboost for Java?**
+## Why another implementation of Xgboost for Java?
 
 At Bleckwen we use Machine Learning within streaming applications to detect fraud on financial transactions. Our objective is to minimize end-to-end latency especially for Instant Payments and to increase global throughput (number of transactions processed by seconds)
 
@@ -10,7 +8,7 @@ We also looked at alternatives such as https://github.com/h2oai/xgboost-predicto
 
 This implementation is faster and the scala code is concise and clear. Additionally we've added more unit tests and a comparison test with XGBoost to ensure predictor integrity
 
-**How to use it?**
+## How to use it?
 
 See the examples included in the README
 
