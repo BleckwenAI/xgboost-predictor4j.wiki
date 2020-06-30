@@ -6,7 +6,14 @@ At Bleckwen we use Machine Learning within streaming applications to detect frau
 
 Initially we used XGboost4J but this package performs poorly in a distributed JVM environnement such as Flink and was not adapted to prediction on-the-fly (no need for `DMatrix`). Additionally the dependency on library `libgomp` is a real deployment constraint and JNI seems to overload the system.
 
-We also looked at alternatives such as https://github.com/h2oai/xgboost-predictor but identified a couple of problems and found that implementation was too much C++ oriented than JVM (why using Int Arrays when we can have Objects?)
+We also looked at alternatives such as https://github.com/h2oai/xgboost-predictor but identified a couple of problems and found that implementation was too much C++ oriented (why using Int Arrays when we can have Objects?)
+
+This implementation is faster and the scala code is concise and clear. Additionally we've added more unit tests and a comparison test with XGBoost to ensure predictor integrity
+
+**How to use it?**
+
+See the examples included in the README
+
 
 
 
