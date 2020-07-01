@@ -3,7 +3,7 @@
 At [Bleckwen](https://bleckwen.ai/) we use Machine Learning within streaming applications to detect frauds on financial transactions. Our objectives are 
 both to minimize the end-to-end latency especially for Instant Payments and to increase the global throughput (number of transactions processed by seconds).
 
-Initially we used [XGboost4J](https://xgboost.readthedocs.io/en/latest/jvm/) but this package performs poorly in a distributed JVM environnement such as Flink and was not adapted to predictions on-the-fly (no need for a feature `DMatrix` bur rather a Vector). Additionally the dependency on library `libgomp` is a deployment constraint and JNI adds an overhead and gives very fluctuent response times.
+Initially we used [XGboost4J](https://xgboost.readthedocs.io/en/latest/jvm/) but this package performs poorly in a distributed JVM environnement such as Flink and was not adapted to predictions on-the-fly (no need for a `DMatrix` features bur rather a simple Vector). Additionally the dependency on library `libgomp` is a major deployment constraint on a shared infrastructure, and the Java Native Interface (JNI) used by XGboost4J adds an overhead and results to very fluctuent response times.
 
 We also looked at alternatives such as https://github.com/h2oai/xgboost-predictor but identified a couple of problems and found a major functional gap: AI interpretability (method `predictContrib`) was missing.
 
