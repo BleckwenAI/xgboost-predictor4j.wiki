@@ -1,6 +1,6 @@
 ## Why another implementation of Xgboost for Java?
 
-At Bleckwen we use Machine Learning within streaming applications to detect fraud on financial transactions. Our objective is to minimize end-to-end latency especially for Instant Payments and to increase global throughput (number of transactions processed by seconds)
+At [Bleckwen](https://bleckwen.ai/) we use Machine Learning within streaming applications to detect fraud on financial transactions. Our objective is to minimize end-to-end latency especially for Instant Payments and to increase global throughput (number of transactions processed by seconds)
 
 Initially we used [XGboost4J](https://xgboost.readthedocs.io/en/latest/jvm/) but this package performs poorly in a distributed JVM environnement such as Flink and was not adapted to prediction on-the-fly (no need for `DMatrix`). Additionally the dependency on library `libgomp` is a real deployment constraint and JNI seems to overload the system.
 
