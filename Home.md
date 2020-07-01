@@ -15,9 +15,20 @@ The main API supports both Scala and Java Collections (`Array` and `Map`) as inp
 
 Additionally we've added more unit tests and a comparison test with XGBoost4J  to ensure predictor integrity
 
+## Does it perform better?
+
+Yes, as shown in the README the predict is in average twice faster. 
+To complete..
+
 ## How to use it?
 
 See the examples included in the README. Basically this very close to XGBoost4J and migrating from its should be straightforward
+
+## How to contribute?
+
+We made this project Open Source because we trust and promote XGboost which is probably today the only ML algorithm that can satisfy our business requirements (on the fly predictions and explainable AI). Also we want to share our expertise and concerns and get your feedback.
+
+
 
 
 
