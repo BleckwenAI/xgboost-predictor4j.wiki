@@ -17,8 +17,8 @@ Additionally we've added more unit tests and a comparison test with XGBoost4J  t
 
 ## Does it perform better?
 
-Yes, as shown in the README the predict is in average twice faster. 
-To complete..
+Yes, as shown in the README the predict is in average twice faster but we obtained significant gains in a distributed environment. The maximum throughput 
+(number of transactions that the system can process keeping end to end latency in the 300 ms constraints) were multiplied by 6!
 
 ## How to use it?
 
