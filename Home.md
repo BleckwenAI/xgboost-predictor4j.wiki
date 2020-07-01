@@ -9,26 +9,28 @@ We also looked at alternatives such as https://github.com/h2oai/xgboost-predicto
 
 ## What are the key features of this implementation?
 
-The purpose was to have a simple and fast Xgboost predictor for JVM without any external dependency and that supports AI interpretability. The code is written in Scala which gives a very concise and clear implementation. The design is fully object oriented and does not not use Integer Arrays and special tricks like bit shift operators.
+The purpose was to have a simple and fast Xgboost predictor for JVM without any external dependency and with support of AI interpretability. 
 
-The main API supports both Scala and Java Collections (`Array` and `Map`) as input/output. For instance, if you call the API with a Java Map you will get a Java Array as a result.
+The code is written in Scala which gives a very concise and clear implementation. The design is fully object oriented and does not not use Integer Arrays and special tricks like bit shift operators.
 
-Additionally we've added more unit tests and a comparison test with XGBoost4J  to ensure predictor integrity.
+The APIs support both Scala and Java Collections (`Array` and `Map`) as input/output. For instance, if you call the API with a Java Map or Array you will get a Java Array as a result. If you use Scala Map, you'll get a Scala Array.
 
-## Does it perform better?
+Also we've added more unit tests and a comparison unit test with XGBoost4J to ensure predictor integrity with different models version.
+
+## Does it perform faster?
 
 Yes, as shown in the README the predict is in average twice faster but we obtained significant gains in a distributed environment. The maximum throughput 
-(number of transactions that the system can process keeping end to end latency in the 300 ms constraints) were multiplied by at least four.
+(number of transactions that the system can process keeping end to end latency in the 300 ms constraints) were multiplied by at least 4 and the CPU utilization was clearly reduced.
 
 ## How to use it?
 
-See the examples included in the README. Basically this very close to XGBoost4J and migrating from its should be straightforward.
+See the small examples included in the README. Basically this very close to XGBoost4J and migrating from its should be straightforward.
 
 ## How to contribute?
 
-We made this project Open Source because we trust and promote XGboost which is probably today the only ML algorithm that can satisfy our business requirements (on the fly predictions and explainable AI). Also we want to share our expertise and concerns and get your feedback.
+We made this project Open Source because we trust and promote XGboost which is probably today the only ML algorithm that can satisfy our business requirements i.e. on the fly predictions and explainable AI. Also we want to share our expertise on the domain and get any valuable feedback.
 
-
+If you want to enhance this project, feel free to open an issue or create a branch but remember: the key criteria is performance here! (use the Makefile goal `bench` to benchmark  any change).
 
 
 
