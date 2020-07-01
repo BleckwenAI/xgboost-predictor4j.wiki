@@ -13,16 +13,16 @@ The purpose was to have a simple and fast Xgboost predictor for JVM without any 
 
 The main API supports both Scala and Java Collections (`Array` and `Map`) as input/output. For instance, if you call the API with a Java Map you will get a Java Array as a result.
 
-Additionally we've added more unit tests and a comparison test with XGBoost4J  to ensure predictor integrity
+Additionally we've added more unit tests and a comparison test with XGBoost4J  to ensure predictor integrity.
 
 ## Does it perform better?
 
 Yes, as shown in the README the predict is in average twice faster but we obtained significant gains in a distributed environment. The maximum throughput 
-(number of transactions that the system can process keeping end to end latency in the 300 ms constraints) were multiplied by 6!
+(number of transactions that the system can process keeping end to end latency in the 300 ms constraints) were multiplied by at least four.
 
 ## How to use it?
 
-See the examples included in the README. Basically this very close to XGBoost4J and migrating from its should be straightforward
+See the examples included in the README. Basically this very close to XGBoost4J and migrating from its should be straightforward.
 
 ## How to contribute?
 
