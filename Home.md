@@ -15,6 +15,10 @@ The code is written in Scala which gives a very concise and clear implementation
 
 The APIs support both Scala and Java Collections (`Array` and `Map`) as input/output. For instance, if you call the API with a Java Map or Array you will get a Java Array as a result. If you use Scala Map, you'll get a Scala Array.
 
+The package provides two implementation of AI interpretability:
+* `predictContrib()`: that uses the [SHAP](https://arxiv.org/pdf/1802.03888.pdf) algorithm similarly to XGboost4J `predictContrib()`
+* `predictApproxContrib()` that uses a faster but inaccurate interpretation algorithm for Random Forests http://blog.datadive.net/interpreting-random-forests/ (this also exists in XGboost4J but not exposed). This second algorithm is 10 times faster.
+
 Also we've added more unit tests and a comparison unit test with XGBoost4J to ensure predictor integrity with different models version.
 
 ## Does it perform faster?
