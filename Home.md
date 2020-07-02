@@ -13,7 +13,7 @@ The purpose was to have a simple and fast Xgboost predictor for JVM without any 
 
 The package provides two implementation of AI interpretability:
 * `predictContrib()`: that uses the [SHAP](https://arxiv.org/pdf/1802.03888.pdf) algorithm similarly to XGboost4J. This algorithm is a bit slow as it requires a walkthrough across all possible paths of all decisions trees.
-* `predictApproxContrib()` that uses a faster (x 10) but inaccurate interpretation algorithm for Random Forests http://blog.datadive.net/interpreting-random-forests/ (this also exists in XGboost4J but not exposed).
+* `predictApproxContrib()` that uses a faster (x 10) but inaccurate interpretation algorithm for Random Forests http://blog.datadive.net/interpreting-random-forests/ (it also exists in XGboost4J but not exposed).
 
 The code is written in Scala which gives a very concise and clear implementation. The design is fully object oriented and does not not use Integer Arrays and special tricks like bit shift operators.
 
