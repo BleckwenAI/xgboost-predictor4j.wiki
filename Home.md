@@ -33,7 +33,7 @@ See the small examples included in the README. Basically this very close to XGBo
 
 ## How to contribute?
 
-We made this project Open Source because we trust and promote XGboost which is probably today the only ML algorithm that can satisfy our business requirements i.e. on the fly predictions and explainable AI. Also we want to share our expertise on the domain and get any valuable feedback.
+We made this project Open Source because we trust and promote XGboost which is likely the only ML algorithm that can satisfy our business requirements i.e. on the fly predictions and explainable AI. Also we want to share our expertise on the domain and get any valuable feedback.
 
 If you want to enhance this project, feel free to open an issue or create a branch but remember: the key criteria is performance here! (use the Makefile goal `bench` to benchmark  any change).
 
