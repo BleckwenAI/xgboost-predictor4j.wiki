@@ -7,6 +7,8 @@ Initially we used [XGboost4J](https://xgboost.readthedocs.io/en/latest/jvm/) but
 
 We also looked at alternatives such as https://github.com/h2oai/xgboost-predictor but identified a couple of problems and found a major functional gap: AI interpretability (method `predictContrib`) was missing.
 
+Note also that we use a small number of features (max 100)
+
 ## What are the key features of this implementation?
 
 The purpose was to have a simple and fast Xgboost predictor for JVM without any external dependency and with support of AI interpretability. 
@@ -23,7 +25,7 @@ Also we've added more unit tests and a comparison unit test with XGBoost4J to en
 
 ## Does it perform faster?
 
-Yes, as shown in the BENCH.md the predict is in average twice faster but we obtained significant gains in a distributed environment.
+Yes, as shown in the BENCH.md the predict is in average twice faster but we obtained significant gains in a distributed environment (Kafka, Flink) with a gain of ***x6***.
 
 The maximum throughput (number of transactions that the system can process keeping end to end latency in the 300 ms constraints) were multiplied by at least 4 and the CPU utilization was clearly reduced.
 
